@@ -128,7 +128,7 @@ export const EXPERIENCE: TimelineItem[] = [
     detail: [
       "Acted as the first point of contact for student enquiries, resolving registration and payment issues directly and triaging complex cases to the right department.",
       "Coordinated with teams such as IT and Finance to move urgent cases forward, judging what needed immediate attention.",
-      "Kept communication simple and reassuring for students under pressure, always giving a clear next step rather than just passing the issue on.",
+      "Provided empathetic, professional support to students dealing with time-sensitive enquiries and complex issues.",
     ],
   },
   {
@@ -136,7 +136,7 @@ export const EXPERIENCE: TimelineItem[] = [
     title: "UK Student Recruitment Ambassador — University of Greenwich",
     detail: [
       "Supported prospective students through the admissions process across email, calls, live chat and the university CRM.",
-      "Advised on entry requirements and submitted applications on students' behalf during high-demand periods.",
+      "Advised prospective students on entry requirements and application processes during high-demand recruitment periods.",
       "Handled a high volume of daily enquiries, switching channels quickly while keeping responses clear, professional and adapted to each person.",
     ],
   },

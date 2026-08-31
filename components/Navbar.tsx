@@ -5,7 +5,7 @@ import Clock from "./Clock";
 import SearchModal from "./SearchModal";
 import { GITHUB_URL, LINKEDIN_URL } from "@/lib/data";
 
-export default function TopBar({ onMenu }: { onMenu: () => void }) {
+export default function Navbar({ onMenu }: { onMenu: () => void }) {
   const [searchOpen, setSearchOpen] = useState(false);
 
   useEffect(() => {
@@ -42,7 +42,7 @@ export default function TopBar({ onMenu }: { onMenu: () => void }) {
         </div>
       </div>
 
-      {/* Right: meta + links + search + resume */}
+      {/* Right: meta + links + search */}
       <div className="flex items-center gap-3 text-xs text-muted sm:gap-4">
         <div className="hidden sm:block">
           <Clock />
