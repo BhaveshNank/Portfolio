@@ -45,6 +45,43 @@ export const PROJECTS: Project[] = [
     live: "https://growahead-beta.vercel.app",
   },
   {
+    title: "VS Code Portfolio",
+    description:
+      "A real portfolio, presented through a VS Code-style interface rather than a static page. Includes a recursive file explorer, drag-to-resize panels, an in-browser terminal with command history, live GitHub API data, and a 7-theme system with instant switching. The theme system required rebuilding core UI components to read CSS variables through inline styles, since Tailwind's compiled classes do not update live.",
+    image: "/projects/vscode-portfolio.png",
+    tech: [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "GitHub API",
+    ],
+    github: "https://github.com/BhaveshNank/vscode-portfolio",
+    live: "https://vscode-portfolio-rho.vercel.app",
+  },
+  {
+    title: "Transaction Intelligence",
+    description:
+      "Python-based transaction analytics service. Bank transaction CSVs are ingested, validated row-by-row with Pydantic, and deduplicated via SHA-256 content hashing so re-uploading the same export is a no-op. A rule-based engine categorizes transactions at ingest time; spend summaries and category breakdowns are generated via SQL aggregation across user-scoped endpoints with JWT auth. 30+ pytest tests run in CI against a live PostgreSQL container; backend is Dockerized with automated Alembic migrations on each release.",
+    image: "/projects/transaction-intelligence.png",
+    tech: [
+      "FastAPI",
+      "Python",
+      "PostgreSQL",
+      "SQLAlchemy",
+      "Pydantic",
+      "pytest",
+      "Docker",
+      "GitHub Actions",
+      "Neon",
+      "Render",
+      "Vercel",
+    ],
+    github: "https://github.com/BhaveshNank/transaction-intelligence",
+    live: "https://transaction-intelligence-two.vercel.app",
+  },
+  {
     title: "VisionTech",
     description:
       "AI-powered electronics store where users describe what they want in natural language instead of browsing filters. Built on a three-layer Flask backend (routes / services / repositories); Gemini recommendations are validated against the real product catalog before reaching the user, so the model cannot surface products that do not exist. Deployed via GitHub Actions across Vercel and Render.",
@@ -60,22 +97,6 @@ export const PROJECTS: Project[] = [
     ],
     github: "https://github.com/BhaveshNank/VisionTech-v2",
     live: "https://vision-tech-v2.vercel.app",
-  },
-  {
-    title: "VS Code Portfolio",
-    description:
-      "A real portfolio, presented through a VS Code-style interface rather than a static page. Includes a recursive file explorer, drag-to-resize panels, an in-browser terminal with command history, live GitHub API data, and a 7-theme system with instant switching. The theme system required rebuilding core UI components to read CSS variables through inline styles, since Tailwind's compiled classes do not update live.",
-    image: "/projects/vscode-portfolio.png",
-    tech: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "Framer Motion",
-      "GitHub API",
-    ],
-    github: "https://github.com/BhaveshNank/vscode-portfolio",
-    live: "https://vscode-portfolio-rho.vercel.app",
   },
   {
     title: "JavaChatApp",
@@ -104,14 +125,19 @@ export const SKILLS: { name: string; icon: string }[] = [
   { name: "Next.js", icon: "siNextdotjs" },
   { name: "Node.js", icon: "siNodedotjs" },
   { name: "Python", icon: "siPython" },
+  { name: "FastAPI", icon: "siFastapi" },
   { name: "Flask", icon: "siFlask" },
   { name: "Java", icon: "siOpenjdk" },
   { name: "PostgreSQL", icon: "siPostgresql" },
+  { name: "SQLAlchemy", icon: "siSqlalchemy" },
+  { name: "Pydantic", icon: "siPydantic" },
   { name: "MongoDB", icon: "siMongodb" },
   { name: "Tailwind CSS", icon: "siTailwindcss" },
   { name: "Git", icon: "siGit" },
+  { name: "Docker", icon: "siDocker" },
   { name: "AWS", icon: "siAmazonwebservices" },
   { name: "Jest", icon: "siJest" },
+  { name: "pytest", icon: "siPytest" },
   { name: "GitHub Actions", icon: "siGithubactions" },
 ];
 
